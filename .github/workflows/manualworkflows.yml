@@ -1,8 +1,7 @@
 name: manual_workflow
 
 on:
-  push: 
-    branches: [main]
+  workflow_dispatch: 
 
 jobs:
   demo:
