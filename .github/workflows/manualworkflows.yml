@@ -2,6 +2,13 @@ name: manual_workflow
 
 on:
   workflow_dispatch: 
+   inputs:
+     name:
+      description: 'Name'
+      type: string|
+      default: 'test'
+       
+     
 
 jobs:
   demo:
