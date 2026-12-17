@@ -7,6 +7,14 @@ on:
       description: 'Name'
       type: string
       default: 'test'
+
+      age:
+        description: 'Age'
+        type: number
+        required: true
+        
+         
+        
        
      
 
@@ -17,3 +25,12 @@ jobs:
    steps:
      - name: Greetings
        run: echo "${{ inputs.name }}"
+
+    steps:
+      - age: 
+        run: echo "${{ inputs.age}}"
+
+
+
+
+
