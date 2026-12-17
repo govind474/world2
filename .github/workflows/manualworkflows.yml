@@ -1,36 +1,25 @@
-name: manual_workflow
+name: Manual Workflow
 
 on:
-  workflow_dispatch: 
-   inputs:
-     name:
-      description: 'Name'
-      type: string
-      default: 'test'
+  workflow_dispatch:
+    inputs:
+      name:
+        description: 'Name'
+        type: string
+        default: 'test'
 
       age:
         description: 'Age'
         type: number
         required: true
-        
-         
-        
-       
-     
 
 jobs:
-  demo:
-   runs-on: ubuntu-latest
-
-   steps:
-     - name: Greetings
-       run: echo "${{ inputs.name }}"
+  manual:
+    runs-on: ubuntu-latest
 
     steps:
-      - age: 
-        run: echo "${{ inputs.age}}"
+      - name: Greetings
+        run: echo "${{ inputs.name }}"
 
-
-
-
-
+      - name: Age
+        run: echo ${{ inputs.age }}
